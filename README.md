@@ -1,6 +1,6 @@
 # Stillpost for iOS
 
-Swift (SwiftUI) client for Stillpost, speaking SPT/1 through the Rust protocol core
+Swift (SwiftUI) client for Stillpost, speaking the Stillpost Protocol through the Rust protocol core
 (`stillpost/protocol`) over a versioned C ABI. Clean-room against the
 specification and its conformance vectors; `stillpost/client-web` remains
 the reference implementation until this client reaches parity.
